@@ -81,3 +81,6 @@ bank-credit-sector-growth-monitor/
 └── docs/
     ├── Harshil_Budhiraja_MBA_Finance_Project.docx     # Complete 18-page MBA Finance analytical report
     └── Bank_Credit_Sector_Growth_Monitor_7_pages.pdf  # Executive visual presentation deck
+- **Environment:** Google Colab / Jupyter Notebook (`.ipynb`)
+- **Language:** Python
+- **Core Workflow:** Data ingestion & cleaning → YoY & percentage-point growth calculations → Cross-verification → Visualization & credit-monitoring dashboard
